@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/vaibhavsingh777/leetcode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vaibhavsingh777/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/vaibhavsingh777/leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0130-surrounded-regions](https://github.com/vaibhavsingh777/leetcode/tree/master/0130-surrounded-regions) |
 | [0139-word-break](https://github.com/vaibhavsingh777/leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/vaibhavsingh777/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vaibhavsingh777/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/vaibhavsingh777/leetcode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/vaibhavsingh777/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/vaibhavsingh777/leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0130-surrounded-regions](https://github.com/vaibhavsingh777/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/vaibhavsingh777/leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/vaibhavsingh777/leetcode/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/vaibhavsingh777/leetcode/tree/master/0542-01-matrix) |
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/vaibhavsingh777/leetcode/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/vaibhavsingh777/leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/vaibhavsingh777/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0130-surrounded-regions](https://github.com/vaibhavsingh777/leetcode/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/vaibhavsingh777/leetcode/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/vaibhavsingh777/leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/vaibhavsingh777/leetcode/tree/master/0207-course-schedule) |
@@ -302,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/vaibhavsingh777/leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0130-surrounded-regions](https://github.com/vaibhavsingh777/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/vaibhavsingh777/leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/vaibhavsingh777/leetcode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/vaibhavsingh777/leetcode/tree/master/0695-max-area-of-island) |
@@ -352,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/vaibhavsingh777/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/vaibhavsingh777/leetcode/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/vaibhavsingh777/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0130-surrounded-regions](https://github.com/vaibhavsingh777/leetcode/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/vaibhavsingh777/leetcode/tree/master/0133-clone-graph) |
 | [0144-binary-tree-preorder-traversal](https://github.com/vaibhavsingh777/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0200-number-of-islands](https://github.com/vaibhavsingh777/leetcode/tree/master/0200-number-of-islands) |
