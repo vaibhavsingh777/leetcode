@@ -1,12 +1,11 @@
 class Solution {
 public:
     bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
-        //building adjacency list and indegree array
-        int V = numCourses;
-        vector<vector<int>> adj(V);
-        vector<int> indegree(V, 0);
+        int v = numCourses;
+        vector<vector<int>> adj(v);
+        vector<int> indegree(v, 0);
 
-        for(const auto& pair: prerequisites){
+        for (auto& pair : prerequisites) {
             int course = pair[0];
             int prereq = pair[1];
 
@@ -14,26 +13,22 @@ public:
             indegree[course]++;
         }
 
-        //collecting all nodes w/ indegree 0
         queue<int> q;
-        for(int u = 0; u < V; u++){
-            if(indegree[u]==0) q.push(u);
+        for (int i = 0; i < v; i++) {
+            if (indegree[i] == 0)
+                q.push(i);
         }
+        int taken = 0;
 
-        //processing the queue for topoorder
-        vector<int> topoorder;
-        while(!q.empty()){
-            int u = q.front();
+        while (!q.empty()) {
+            int course = q.front();
             q.pop();
-
-            topoorder.push_back(u);
-            for(int v : adj[u]){
-                indegree[v]--;
-                if(indegree[v] == 0) q.push(v);
+            taken++;
+            for (int next : adj[course]) {
+                if (--indegree[next] == 0)
+                    q.push(next);
             }
         }
-
-        if(topoorder.size() != V) return false;
-        else return true;
+        return taken == v;
     }
 };
