@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/vaibhavsingh777/leetcode/tree/master/0994-rotting-oranges) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/vaibhavsingh777/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1020-number-of-enclaves](https://github.com/vaibhavsingh777/leetcode/tree/master/1020-number-of-enclaves) |
+| [1046-last-stone-weight](https://github.com/vaibhavsingh777/leetcode/tree/master/1046-last-stone-weight) |
 | [1109-corporate-flight-bookings](https://github.com/vaibhavsingh777/leetcode/tree/master/1109-corporate-flight-bookings) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/vaibhavsingh777/leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/vaibhavsingh777/leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/vaibhavsingh777/leetcode/tree/master/0023-merge-k-sorted-lists) |
+| [1046-last-stone-weight](https://github.com/vaibhavsingh777/leetcode/tree/master/1046-last-stone-weight) |
 ## Merge Sort
 |  |
 | ------- |
