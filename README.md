@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/vaibhavsingh777/leetcode/tree/master/0133-clone-graph) |
 | [0139-word-break](https://github.com/vaibhavsingh777/leetcode/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/vaibhavsingh777/leetcode/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/vaibhavsingh777/leetcode/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/vaibhavsingh777/leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/vaibhavsingh777/leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/vaibhavsingh777/leetcode/tree/master/0347-top-k-frequent-elements) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/vaibhavsingh777/leetcode/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/vaibhavsingh777/leetcode/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/vaibhavsingh777/leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0205-isomorphic-strings](https://github.com/vaibhavsingh777/leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/vaibhavsingh777/leetcode/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/vaibhavsingh777/leetcode/tree/master/0392-is-subsequence) |
 | [0451-sort-characters-by-frequency](https://github.com/vaibhavsingh777/leetcode/tree/master/0451-sort-characters-by-frequency) |
